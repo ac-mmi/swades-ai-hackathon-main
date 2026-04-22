@@ -1,0 +1,11 @@
+# Local Whisper + optional diarization (install from repo root: pip install -r requirements-transcription.txt)
+# Same list as apps/server/scripts/requirements-transcription.txt
+
+# Core (required)
+openai-whisper
+numpy
+soundfile
+
+# Optional: local speaker diarization (set HF_TOKEN in apps/server/.env)
+# Accept model terms on Hugging Face for pyannote/speaker-diarization-3.1 first.
+pyannote.audio
